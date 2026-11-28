@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bugzilla Bug Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>Bugzilla Bug Dashboard</h1>
+      <span id="refresh-info" class="muted"></span>
+    </div>
+    <div class="actions">
+      <label class="muted theme-picker">Theme
+        <select id="theme-select">
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+      </label>
+      <button id="btn-refresh" class="primary">Refresh</button>
+      <button id="btn-import">Import XML</button>
+      <button id="btn-export">Export XML</button>
+      <input type="file" id="file-import" accept=".xml,application/xml" hidden>
+    </div>
+  </header>
+
+  <section class="settings">
+    <label>Bugzilla URL
+      <input id="set-url" placeholder="https://bugzilla.example.com" spellcheck="false">
+    </label>
+    <label>Assignee (email)
+      <input id="set-assignee" placeholder="user@example.com" spellcheck="false">
+    </label>
+    <label>API key (optional)
+      <input id="set-key" type="password" autocomplete="off" placeholder="Preferred way to log in">
+    </label>
+    <label>Username (optional)
+      <input id="set-username" placeholder="Bugzilla login" autocomplete="off" spellcheck="false">
+    </label>
+    <label>Password (optional)
+      <input id="set-password" type="password" autocomplete="off" placeholder="If no API key">
+    </label>
+    <button id="btn-save" class="primary">Save &amp; Refresh</button>
+  </section>
+
+  <div class="filters">
+    <nav id="status-filter" class="chips"></nav>
+    <label class="muted priority-picker">Priority
+      <select id="priority-filter">
+        <option value="all">All</option>
+        <option value="Critical">Critical</option>
+        <option value="High">High</option>
+        <option value="Medium">Medium</option>
+        <option value="Low">Low</option>
+      </select>
+    </label>
+  </div>
+
+  <div id="message" class="message" hidden></div>
+
+  <main class="table-wrap">
+    <table class="bug-table">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Title</th>
+          <th>Status</th>
+          <th>Priority</th>
+          <th>Deadline</th>
+          <th>Note</th>
+          <th>Updated</th>
+        </tr>
+      </thead>
+      <tbody id="board"></tbody>
+    </table>
+  </main>
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

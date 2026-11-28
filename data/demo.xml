@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<bugboard>
+  <settings>
+    <bugzilla_url>http://bug.bugzilla.test:8888</bugzilla_url>
+    <assigned_to>test@test.test</assigned_to>
+    <api_key />
+    <username>test</username>
+    <password>test</password>
+  </settings>
+  <last_refresh>2026-11-27T06:09:41Z</last_refresh>
+  <bugs>
+    <bug priority="High" deadline="" note="test1" note_time="2026-11-27T03:04:19Z" id="5592" in_list="true">
+      <summary>test1</summary>
+      <status>OPEN</status>
+      <resolution />
+      <product>test1</product>
+      <component>test1</component>
+      <assigned_to>test@test.test</assigned_to>
+      <creation_time>2026-10-12T04:46:36Z</creation_time>
+      <last_change_time>2026-11-23T09:16:57Z</last_change_time>
+      <bug_severity />
+      <version>unspecified</version>
+      <bugzilla_priority>---</bugzilla_priority>
+    </bug>
+ </bugs>
+</bugboard>
